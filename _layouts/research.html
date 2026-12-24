@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<div class="text">
+{{ content }}
+</div>
+
+{% capture me %}<b>{{ site.author_name }}</b>{% endcapture %}
+{% assign groups = "published|Peer-Reviewed Publications,review|Submitted and Under Revision,working|In Preparation" | split: "," %}
+{% for g in groups %}{% assign key = g | split: "|" | first %}{% assign heading = g | split: "|" | last %}
+{% assign list = site.data.publications | where: "status", key %}{% if list.size > 0 %}
+<h2>{{ heading }}</h2>
+<ol class="papers">
+  {% for p in list %}
+  <li>
+    <p class="what">{{ p.title | escape }}</p>
+    <p class="meta">{{ p.authors | escape | replace: site.author_name, me }} ({{ p.year }}).{% if p.journal %} <cite>{{ p.journal | escape }}</cite>{% if p.detail %}, <span class="nw">{{ p.detail | escape }}.</span>{% else %}.{% endif %}{% endif %}{% if p.note %} {{ p.note | escape }}.{% endif %}{% if p.doi or p.link or p.arxiv or p.pdf or p.code %}&ensp;{% endif %}{% if p.doi %}<a class="go" href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}
+      {% if p.link %}<a class="go" href="{% include href.html to=p.link %}">Article</a>{% endif %}
+      {% if p.arxiv %}<a class="go" href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% endif %}
+      {% if p.pdf %}<a class="go" href="{% include href.html to=p.pdf %}">PDF</a>{% endif %}
+      {% if p.code %}<a class="go" href="{% include href.html to=p.code %}">Code</a>{% endif %}</p>
+  </li>
+  {% endfor %}
+</ol>
+{% endif %}{% endfor %}

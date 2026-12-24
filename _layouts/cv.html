@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<div class="text">
+{{ content }}
+</div>
+
+{% comment %} CV 미리보기. 구글 드라이브 주소는 드라이브 미리보기로, PDF 파일은 브라우저의 PDF 보기로 보여 줍니다. {% endcomment %}
+{% assign cv = site.links | where: "icon", "cv" | first %}
+{% if cv.url and cv.url != "" %}
+{% capture url %}{% include cv-url.html %}{% endcapture %}
+{% if url contains "drive.google.com" %}{% assign url = url | replace: "open?id=", "file/d/" | split: "/view" | first | append: "/preview" %}{% else %}{% assign url = url | append: "#view=FitH" %}{% endif %}
+<iframe class="cv" src="{{ url }}" title="CV of {{ site.title }}" loading="lazy" allowfullscreen></iframe>
+{% endif %}

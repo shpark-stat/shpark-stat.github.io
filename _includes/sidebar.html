@@ -1,0 +1,15 @@
+<aside class="me" aria-label="Profile">
+  <img src="{{ site.photo | relative_url }}" alt="Portrait of {{ site.title }}" width="784" height="960">
+  <div class="who">
+    <p class="name">{{ site.title }}</p>
+    <p class="role">{{ site.role }}</p>
+    {% for a in site.affiliation %}<p class="aff">{{ a }}</p>
+    {% endfor %}
+  </div>
+  <ul class="links">
+    {% if site.location %}<li>{% include icon.html name="location" %}{{ site.location }}</li>{% endif %}
+    {% if site.email.user %}<li><a data-user="{{ site.email.user }}" data-domain="{{ site.email.domain }}">{% include icon.html name="email" %}Email</a></li>{% endif %}
+    {% for l in site.links %}{% if l.url and l.url != "" %}<li><a href="{% include href.html to=l.url %}">{% include icon.html name=l.icon %}{{ l.name }}</a></li>
+    {% endif %}{% endfor %}
+  </ul>
+</aside>

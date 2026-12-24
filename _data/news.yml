@@ -1,0 +1,27 @@
+# ================================================================
+#  소식 (첫 화면)
+#  새 소식은 맨 위에 추가하세요. 처음 6개까지만 보입니다.
+#
+#- date: Jan 2027
+#  text: "소식 한 문장."
+#
+#  *별표* 로 감싸면 기울임꼴, [글자](주소) 로 적으면 링크가 됩니다.
+# ================================================================
+
+- date: Mar 2027
+  text: "Upcoming invited talk at ENAR 2027 in Boston."
+
+- date: Dec 2026
+  text: "Received the NYU Langone Health Biostatistics Excellence Postdoctoral Fellow Award."
+
+- date: Sep 2026
+  text: "Two papers on Lung-RADS categorization appeared in the [*Journal of Korean Medical Science*](https://doi.org/10.3346/jkms.2026.41.e231) and the [*Journal of Clinical Medicine*](https://doi.org/10.3390/jcm15176863)."
+
+- date: Aug 2026
+  text: "Our paper on adaptive quantile regression for doubly-censored data was accepted by [*Statistica Sinica*](https://www3.stat.sinica.edu.tw/statistica/fp/SS-2025-0033.html)."
+
+- date: Aug 2026
+  text: "Our paper on robust estimation of individualized quantile treatment effects in high dimensions was accepted by the [*Journal of the Korean Statistical Society*](https://doi.org/10.1007/s42952-026-00391-1)."
+
+- date: Sep 2025
+  text: "Joined NYU Grossman School of Medicine as a postdoctoral researcher."

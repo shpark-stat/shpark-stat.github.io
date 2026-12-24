@@ -1,0 +1,73 @@
+# ================================================================
+#  기본 정보 (왼쪽 프로필과 위쪽 메뉴)
+#  콜론(:) 뒤의 값만 고치고 저장(Commit changes)하면 됩니다.
+# ================================================================
+
+title: Seohyeon Park
+role: Postdoctoral Researcher
+affiliation:
+  - Division of Biostatistics
+  - NYU Grossman School of Medicine
+location: New York, NY
+
+# 프로필 사진. 같은 이름으로 새 사진을 올리면 바로 바뀝니다.
+photo: /assets/img/profile.jpg
+
+# 이메일. 스팸 수집을 막으려고 @ 앞(user)과 뒤(domain)를 나눠 적습니다.
+email:
+  user: Seohyeon.Park
+  domain: nyulangone.org
+
+# 프로필 아래 링크. 주소를 비워 두면("") 보이지 않습니다.
+# icon 에 쓸 수 있는 이름: scholar, github, linkedin, orcid, cv, link
+# CV 주소는 여기와 CV 페이지에 함께 쓰입니다. CV를 files 폴더에 올렸다면 /files/cv.pdf 로 바꾸세요.
+links:
+  - name: Google Scholar
+    icon: scholar
+    url: https://scholar.google.com/citations?user=ksYsdNcAAAAJ&hl=en
+  - name: GitHub
+    icon: github
+    url: https://github.com/shpark-stat
+  - name: LinkedIn
+    icon: linkedin
+    url: ""
+  - name: ORCID
+    icon: orcid
+    url: ""
+  - name: CV
+    icon: cv
+    url: https://drive.google.com/file/d/1bxKYvAvAbr3OWu1xWmVbiWObeFiGHfB_/view
+
+# 위쪽 메뉴
+menu:
+  - name: Home
+    url: /
+  - name: Research
+    url: /research/
+  - name: Talks
+    url: /talks/
+  - name: Teaching
+    url: /teaching/
+  - name: Awards
+    url: /awards/
+  - name: CV
+    url: /cv/
+
+# 논문 목록에서 굵게 표시할 내 이름 (publications.yml에 적은 모양 그대로)
+author_name: Park S
+
+# 구글 검색 결과에 이름과 함께 나오는 설명
+description: >-
+  Seohyeon Park is a postdoctoral researcher in biostatistics at NYU Grossman
+  School of Medicine, working on survival analysis, quantile regression, causal
+  inference and precision medicine.
+
+# ================================================================
+#  아래는 고치지 않아도 됩니다.
+# ================================================================
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - files/README.txt

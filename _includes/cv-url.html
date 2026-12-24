@@ -1,0 +1,3 @@
+{%- comment %} _config.yml 의 links 에 적은 CV 주소 {% endcomment -%}
+{%- assign cv = site.links | where: "icon", "cv" | first -%}
+{%- include href.html to=cv.url -%}

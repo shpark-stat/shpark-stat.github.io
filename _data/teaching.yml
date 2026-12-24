@@ -1,0 +1,60 @@
+# ================================================================
+#  강의 목록 (Teaching 페이지)
+#  학교(school) 아래에 역할(role)을 두고, 그 아래에 과목을 적습니다.
+#  새 과목은 해당 역할의 맨 위에 추가하세요. 묶음 순서를 바꾸면 사이트 순서도 바뀝니다.
+#
+#        - when: 학기
+#          what: 과목 이름
+#          level: Graduate 또는 Undergraduate (과목 옆에 색으로 표시됩니다)
+# ================================================================
+
+- school: Korea University
+  place: Seoul, Korea
+  roles:
+    - role: Instructor
+      courses:
+        - when: Spring 2025
+          what: Mathematics and Programming for Data Science
+          level: Graduate
+
+        - when: Spring 2024
+          what: Calculus for Statistics (STAT 201)
+          level: Undergraduate
+
+        - when: Fall 2023
+          what: Calculus for Statistics (STAT 201)
+          level: Undergraduate
+
+        - when: Summer 2023
+          what: Elementary Statistics (STAT 170)
+          level: Undergraduate
+
+    - role: Teaching Assistant
+      courses:
+        - when: Winter 2023
+          what: Statistics (IWC 207)
+          level: Undergraduate
+
+        - when: Fall 2021
+          what: Time Series Analysis (STAT 302)
+          level: Undergraduate
+
+        - when: Spring 2021
+          what: Calculus for Statistics (STAT 201)
+          level: Undergraduate
+
+        - when: Fall 2020
+          what: Statistical Data Science 1 (STAT 346)
+          level: Undergraduate
+
+
+# NYU Langone에서 강의하게 되면 아래 여덟 줄의 맨 앞 # 하나씩만 지우고 내용을 채우세요.
+#
+#- school: NYU Langone Health
+#  place: New York, USA
+#  roles:
+#    - role: Guest Lecturer
+#      courses:
+#        - when: Spring 2027
+#          what: 과목 이름
+#          level: Graduate

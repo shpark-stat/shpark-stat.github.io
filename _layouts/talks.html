@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<div class="text">
+{{ content }}
+</div>
+
+{% for g in site.data.talks %}{% if g.talks.size > 0 %}
+<h2>{{ g.group }}</h2>
+<ul class="rows lined">
+  {% for t in g.talks %}
+  <li>
+    <span class="when">{{ t.when }}</span>
+    <div>
+      {% capture tag %}{% if t.scope %} <span class="tag {{ t.scope | slugify }}">{{ t.scope | escape }}</span>{% endif %}{% endcapture %}
+      <p class="what">{{ t.event | escape }}{% if t.place %}<span class="place">, <span class="nw">{{ t.place | escape }}{{ tag }}</span></span>{% else %}{{ tag }}{% endif %}</p>
+      <p class="talk">{{ t.title | escape }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}{% endfor %}

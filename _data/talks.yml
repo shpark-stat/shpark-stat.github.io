@@ -1,0 +1,89 @@
+# ================================================================
+#  발표 목록 (Talks 페이지)
+#  Contributed Talks, Invited Talks, Posters 세 묶음입니다.
+#  새 발표는 해당 묶음의 맨 위에 추가하세요. 묶음 순서를 바꾸면 사이트 순서도 바뀝니다.
+#
+#    - when: Aug 2027
+#      event: 학회 이름
+#      place: 도시, 나라
+#      scope: International 또는 Domestic (도시 옆에 색으로 표시됩니다)
+#      title: "발표 제목은 큰따옴표 안에"
+# ================================================================
+
+- group: Contributed Talks
+  talks:
+    - when: Aug 2026
+      event: Joint Statistical Meetings (JSM)
+      place: Boston, USA
+      scope: International
+      title: "Generalized functional linear mean residual life model with right-censored data"
+
+    - when: Aug 2025
+      event: Joint Statistical Meetings (JSM)
+      place: Nashville, USA
+      scope: International
+      title: "Adaptive quantile regression for doubly-censored data"
+
+    - when: Dec 2024
+      event: Korean Data Analysis Society Winter Conference
+      place: Daejeon, Korea
+      scope: Domestic
+      title: "Variable selection for individualized quantile treatment effects"
+
+    - when: Jul 2024
+      event: Korean Statistical Society Summer Conference
+      place: Seoul, Korea
+      scope: Domestic
+      title: "Linear censored quantile regression for doubly-censored data via adaptive loss function"
+
+    - when: Jan 2024
+      event: Korean Data Analysis Society Winter Conference
+      place: Busan, Korea
+      scope: Domestic
+      title: "Linear censored quantile regression for doubly-censored data via adaptive loss function"
+
+    - when: Aug 2023
+      event: Joint Statistical Meetings (JSM)
+      place: Toronto, Canada
+      scope: International
+      title: "Rank-based regression for doubly interval-censored data"
+
+    - when: Aug 2023
+      event: International Conference on Econometrics and Statistics (EcoSta)
+      place: Tokyo, Japan
+      scope: International
+      title: "Rank-based regression for doubly interval-censored data"
+
+    - when: Jul 2023
+      event: Korean Data Analysis Society Summer Conference
+      place: Seoul, Korea
+      scope: Domestic
+      title: "Rank-based regression for doubly interval-censored data"
+
+    - when: Jun 2023
+      event: Korean Statistical Society Summer Conference
+      place: Busan, Korea
+      scope: Domestic
+      title: "Rank-based regression for doubly interval-censored data"
+
+    - when: Jun 2022
+      event: Korean Statistical Society Summer Conference
+      place: Seoul, Korea
+      scope: Domestic
+      title: "Doubly-robust optimal quantile treatment regimes under observational studies"
+
+- group: Invited Talks
+  talks:
+    - when: Mar 2027
+      event: ENAR Spring Meeting
+      place: Boston, USA
+      scope: International
+      title: "Generalized functional linear mean residual life model with right-censored data"
+
+- group: Posters
+  talks:
+    - when: Nov 2026
+      event: Statistical Learning and Data Science Conference (SLDS)
+      place: New York, USA
+      scope: International
+      title: "Generalized functional linear mean residual life model with right-censored data"

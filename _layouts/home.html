@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% comment %} index.md 의 첫 번째 ## 제목 앞에 전구 아이콘을 붙입니다. 제목 문구는 자유롭게 바꿔도 됩니다. {% endcomment %}
+{% capture bulb %}">{% include icon.html name="bulb" %}{% endcapture %}
+{% assign parts = content | split: '<h2 id="' %}
+<div class="text">
+{{ parts[0] }}{% for part in parts offset: 1 %}<h2 id="{% if forloop.first %}{{ part | replace_first: '">', bulb }}{% else %}{{ part }}{% endif %}{% endfor %}
+</div>
+
+{% if site.data.news.size > 0 %}
+<h2>{% include icon.html name="news" %}News</h2>
+<ul class="rows">
+  {% for n in site.data.news limit: 6 %}
+  <li><span class="when">{{ n.date }}</span><div>{{ n.text | markdownify }}</div></li>
+  {% endfor %}
+</ul>
+{% endif %}

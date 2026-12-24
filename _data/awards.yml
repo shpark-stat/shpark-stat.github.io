@@ -1,0 +1,55 @@
+# ================================================================
+#  수상 목록 (Awards 페이지)
+#
+#    - when: 연도
+#      what: 상 이름
+#      where: 기관, 도시, 나라
+#
+#  묶음 제목이 필요하면 맨 위의 group 에 이름을 적으세요. 비워 두면 보이지 않습니다.
+# ================================================================
+
+- group: ""
+  items:
+    - when: 2026
+      what: NYU Langone Health Biostatistics Excellence Postdoctoral Fellow Award
+      where: NYU Langone Health, New York, USA
+
+    - when: 2025
+      what: 2024 KU Graduate School Outstanding Thesis Award
+      where: Korea University, Seoul, Korea
+
+    - when: 2025
+      what: 2024 KU Graduate School Achievement Award
+      where: Korea University, Seoul, Korea
+
+    - when: 2025
+      what: 2024 KISS Outstanding Student Paper Award
+      where: Korean International Statistical Society, Nashville, USA
+
+    - when: 2024
+      what: Student Oral Presentation Award, 3rd Place
+      where: The Korean Statistical Society, Seoul, Korea
+
+    - when: 2024
+      what: Student Oral Presentation Award, 3rd Place
+      where: The Korean Data Analysis Society, Busan, Korea
+
+    - when: 2023
+      what: Student Oral Presentation Award, Encouragement Prize
+      where: The Korean Data Analysis Society, Seoul, Korea
+
+    - when: 2023
+      what: Student Oral Presentation Award, 3rd Place
+      where: The Korean Statistical Society, Busan, Korea
+
+    - when: 2022
+      what: Student Oral Presentation Award, 3rd Place
+      where: The Korean Statistical Society, Seoul, Korea
+
+    - when: 2020
+      what: 2nd Place, 2020 Big Contest (Big Data Competition)
+      where: Prize from Korea Association for ICT Promotion, Seoul, Korea
+
+    - when: 2017
+      what: Dean's List
+      where: Sungkyunkwan University, Seoul, Korea

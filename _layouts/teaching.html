@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<div class="text">
+{{ content }}
+</div>
+
+{% for s in site.data.teaching %}
+<h2>{{ s.school | escape }}{% if s.place %}<span class="place">, {{ s.place | escape }}</span>{% endif %}</h2>
+{% for r in s.roles %}
+{% if r.role %}<h3>{{ r.role | escape }}</h3>{% endif %}
+<ul class="rows lined wide">
+  {% for c in r.courses %}
+  <li>
+    <span class="when">{{ c.when }}</span>
+    <p class="what"><span class="course">{{ c.what | escape }}</span>{% if c.level %} <span class="tag {{ c.level | slugify }}">{{ c.level | escape }}</span>{% endif %}</p>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
+{% endfor %}
